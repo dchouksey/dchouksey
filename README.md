@@ -1,5 +1,17 @@
 # 💫 About Me:
-I am an engineering student and developer with experience across full-stack web development, Machine Learning, Deep Learning, Computer Vision, and Generative AI.<br><br>In web development, I work with the MERN stack to build scalable, user-friendly applications from frontend to backend.<br>In Machine Learning, I focus on data analysis, model building, and real-world problem solving.<br>In Deep Learning, I explore neural networks and architectures for complex pattern recognition tasks.<br>In Computer Vision, I work on image-based systems using modern deep learning techniques.<br>In Generative AI, I experiment with LLMs and AI-powered applications to create intelligent systems.<br><br>Alongside these, I actively improve my Data Structures & Algorithms, problem-solving skills, and code quality.
+I am an engineering student and developer with a strong foundation in full-stack web development, Machine Learning, Deep Learning, Computer Vision, and Generative AI.<br><br>
+
+In web development, I build complete, production-ready applications using the MERN stack, focusing on clean architecture, scalability, and user experience across both frontend and backend.<br>
+
+In Machine Learning, I possess solid core knowledge of data preprocessing, feature engineering, model training, and evaluation, applying ML techniques to real-world problems.<br>
+
+In Deep Learning, I work with neural networks and modern architectures, developing a strong understanding of how deep models learn complex patterns from data.<br>
+
+In Computer Vision, I have good hands-on experience with image-based systems, leveraging deep learning methods for tasks such as classification, detection, and analysis.<br>
+
+In Generative AI, I am deeply interested in LLMs and AI-powered systems, actively exploring model behavior, prompt engineering, and real-world GenAI applications.<br><br>
+
+Alongside these domains, I continuously strengthen my Data Structures & Algorithms, problem-solving ability, and overall code quality.
 
 
 # 💻 Tech Stack:
