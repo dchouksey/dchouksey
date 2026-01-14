@@ -19,9 +19,19 @@ Alongside these domains, I continuously strengthen my Data Structures & Algorith
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dchouksey&theme=gotham" />
+  <picture>
+    <source srcset="https://github-readme-stats.vercel.app/api?username=dchouksey&theme=gotham" />
+  </picture>
+
   <br/><br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=dchouksey&theme=gotham" />
+
+  <picture>
+    <source srcset="https://nirzak-streak-stats.vercel.app/?user=dchouksey&theme=gotham" />
+  </picture>
+
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dchouksey&theme=gotham&layout=compact" />
+
+  <picture>
+    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dchouksey&theme=gotham&layout=compact" />
+  </picture>
 </p>
